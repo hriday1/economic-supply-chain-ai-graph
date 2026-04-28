@@ -1,0 +1,58 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+build
+coverage
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.npmrc
+*.secret
+*secret*.json
+credentials*.json
+client_secret*.json
+service-account*.json
+firebase-service-account*.json
+google-services.json
+GoogleService-Info.plist
+id_rsa
+id_ed25519
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cert
+*.jks
+*.keystore
+.aws/
+.azure/
+.gcloud/
+.kube/
+*.tfvars
+*.tfvars.json
+
+# Local caches
+.vite
+.turbo
+.cache
+.parcel-cache
+
+# Editors and OS files
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Logs and TypeScript build metadata
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
